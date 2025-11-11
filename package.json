@@ -1,0 +1,14 @@
+{
+  "name": "backend-logic-cover",
+  "version": "1.0.0",
+  "description": "This repository is a complete Node.js learning and practice hub. It covers everything from basic concepts to advanced backend architecture, API development, authentication, real-time systems, and deployment — all aligned with industry standards.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
